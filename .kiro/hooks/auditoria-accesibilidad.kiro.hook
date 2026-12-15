@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "name": "Auditoría rápida WCAG y RGPD al guardar UI",
+  "description": "Verifica que los cambios en componentes cumplan con labels, contraste, foco y enmascaramiento de NIF.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/**/*.tsx",
+      "src/**/*.jsx",
+      "src/**/*.html"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Revisa el archivo recién editado aplicando las reglas de .kiro/steering/02-accesibilidad-y-ui.md y .kiro/steering/03-normativa-fiscal-y-rgpd.md. Verifica: 1) Todos los inputs tienen label asociado, 2) No hay divs clickables sin rol/teclado, 3) Los NIF en listados aparecen enmascarados. Si encuentras algún fallo, corrígelo directamente."
+  }
+}

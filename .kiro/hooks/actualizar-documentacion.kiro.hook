@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Generar Checklist README para Entrega",
+  "description": "Audita el proyecto completo y actualiza README.md con las instrucciones y checklists de WCAG 2.1 AA y Responsive.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Analiza el código fuente actual del proyecto y actualiza README.md incluyendo: 1) Descripción del proyecto y stack, 2) Instrucciones paso a paso para arrancar en local, 3) Estructura de carpetas de especificaciones (.kiro/specs, steering, hooks), 4) Tabla de comprobación verificada de Accesibilidad (WCAG 2.1 AA) y Diseño Responsive (320px a escritorio), y 5) Confirmación de cumplimiento RGPD y uso exclusivo de datos sintéticos."
+  }
+}
