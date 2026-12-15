@@ -1,0 +1,120 @@
+@page {
+  size: A4;
+  margin: 15mm;
+}
+
+@media print {
+  .skip-link,
+  .barra-accesibilidad,
+  header nav,
+  nav,
+  footer,
+  button,
+  .no-imprimir {
+    display: none !important;
+  }
+
+  /* El pie del propio certificado (código y fecha de expedición) sí se imprime. */
+  .certificado footer {
+    display: block !important;
+    margin-top: 1rem;
+    border-top: 1px solid #000;
+    padding-top: 0.5rem;
+  }
+
+  /*
+   * La impresión no depende de las preferencias de pantalla: se neutralizan el
+   * alto contraste (data-contraste) y la escala de texto (data-escala).
+   */
+  html,
+  html[data-contraste],
+  html[data-contraste='alto'],
+  html[data-escala],
+  html[data-escala='125'],
+  html[data-escala='150'] {
+    --color-fondo: #fff;
+    --color-texto: #000;
+    --color-acento: #000;
+    --color-error: #000;
+    --color-foco: #000;
+    --color-borde: #000;
+    font-size: 11pt !important;
+  }
+
+  html,
+  body,
+  html[data-contraste='alto'] body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  html[data-contraste='alto'] a,
+  html[data-contraste='alto'] .certificado,
+  html[data-contraste='alto'] .certificado * {
+    background: transparent !important;
+    color: #000 !important;
+  }
+
+  .certificado {
+    border: 1px solid #000;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .certificado section,
+  .certificado tr,
+  .certificado header,
+  .certificado footer {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* La tabla del certificado anual se mantiene como tabla (no tarjetas). */
+  .certificado .tabla-responsive {
+    display: table !important;
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .certificado .tabla-responsive thead {
+    display: table-header-group !important;
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    clip: auto !important;
+    overflow: visible !important;
+  }
+
+  .certificado .tabla-responsive tbody {
+    display: table-row-group !important;
+  }
+
+  .certificado .tabla-responsive tr {
+    display: table-row !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0;
+  }
+
+  .certificado .tabla-responsive th,
+  .certificado .tabla-responsive td {
+    display: table-cell !important;
+    padding: 0.3rem 0.5rem;
+    border: 1px solid #000 !important;
+    text-align: left;
+  }
+
+  .certificado .tabla-responsive td::before {
+    content: none !important;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  /* Sin URL impresas tras los enlaces. */
+  a[href]::after,
+  a[href]::before {
+    content: none !important;
+  }
+}

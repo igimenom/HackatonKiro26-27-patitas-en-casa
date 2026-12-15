@@ -1,0 +1,68 @@
+/* Temas controlados por atributos de <html>: data-escala y data-contraste. */
+
+html[data-escala='125'] {
+  font-size: 125%;
+}
+
+html[data-escala='150'] {
+  font-size: 150%;
+}
+
+html[data-contraste='alto'] {
+  --color-fondo: #000000;
+  --color-texto: #ffffff;
+  --color-acento: #ffff00;
+  --color-error: #ff8080;
+  --color-foco: #ffff00;
+  --color-borde: #ffffff;
+}
+
+html[data-contraste='alto'] body {
+  background: #000000;
+  color: #ffffff;
+}
+
+html[data-contraste='alto'] a {
+  color: #ffff00;
+}
+
+/* El enlace de salto usa el acento como fondo: texto negro (amarillo sobre amarillo sería ilegible). */
+html[data-contraste='alto'] a.skip-link {
+  background: #ffff00;
+  color: #000000;
+}
+
+html[data-contraste='alto'] button,
+html[data-contraste='alto'] input,
+html[data-contraste='alto'] select,
+html[data-contraste='alto'] textarea {
+  border: 2px solid #ffffff;
+  background: #000000;
+  color: #ffffff;
+}
+
+html[data-contraste='alto'] button[aria-current='page'],
+html[data-contraste='alto'] button[aria-pressed='true'] {
+  background: #ffffff;
+  color: #000000;
+}
+
+html[data-contraste='alto'] button:disabled {
+  color: #cccccc;
+  border-style: dashed;
+}
+
+html[data-contraste='alto'] :focus-visible {
+  outline: 3px solid #ffff00;
+  outline-offset: 2px;
+}
+
+html[data-contraste='alto'] .modal {
+  border: 2px solid #ffffff;
+}
+
+html[data-contraste='alto'] .tabla-responsive tr,
+html[data-contraste='alto'] .tabla-responsive th,
+html[data-contraste='alto'] .tabla-responsive td {
+  border-color: #ffffff;
+}

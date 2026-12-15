@@ -3,16 +3,6 @@
   "executionHistory": {
     "0.1 Inicializar proyecto Vite + React + TypeScript y Vitest. Crear estructura `models/`, `services/`, `components/`, `views/`, `legal/`, `styles/`. _(T-04)_": [
       {
-        "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
-        "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
-        "timestamp": 1797325640494
-      },
-      {
-        "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
-        "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
-        "timestamp": 1797325649037
-      },
-      {
         "executionId": "86f08faa-3296-4f72-979c-6551ae78029c",
         "chatSessionId": "sess_92810a41-89c6-43f7-ad8f-26f38fcef1cd",
         "timestamp": 1797326115023
@@ -26,6 +16,41 @@
         "executionId": "86f08faa-3296-4f72-979c-6551ae78029c",
         "chatSessionId": "sess_92810a41-89c6-43f7-ad8f-26f38fcef1cd",
         "timestamp": 1797326123286
+      },
+      {
+        "executionId": "8536179a-5505-47a5-a037-d88528b7d786",
+        "chatSessionId": "sess_2bd91e87-ea6a-4131-8425-315e9c58725e",
+        "timestamp": 1797326578157
+      },
+      {
+        "executionId": "8536179a-5505-47a5-a037-d88528b7d786",
+        "chatSessionId": "sess_2bd91e87-ea6a-4131-8425-315e9c58725e",
+        "timestamp": 1797326578343
+      },
+      {
+        "executionId": "8536179a-5505-47a5-a037-d88528b7d786",
+        "chatSessionId": "sess_2bd91e87-ea6a-4131-8425-315e9c58725e",
+        "timestamp": 1797326583488
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327455371
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327455524
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327461204
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327560974
       }
     ],
     "0.2 Crear `index.html` con `<html lang=\"es\">`, enlace de salto, landmarks y `<main id=\"contenido-principal\">`. Implementar el layout base `App` con `header`, `nav aria-label=\"Navegación principal\"` y `footer`; foco al `<h1>` y `document.title` al cambiar de vista. _(T-02.7)_": [
@@ -33,6 +58,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325640668
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327566386
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327662294
       }
     ],
     "0.3 Crear `styles/base.css` con variables de color, `:focus-visible` (`3px solid #005fcc`, offset 2px), objetivos táctiles de 44 px, mobile-first desde 320 px y `prefers-reduced-motion`. _(T-02.3, T-02.6, T-02.9, T-04.4)_": [
@@ -40,6 +75,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325640791
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327667058
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327727944
       }
     ],
     "0.4 Definir modelos en `models/` según el diseño (§3). _(T-04.1)_": [
@@ -47,6 +92,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325640911
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327732807
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327766921
       }
     ],
     "0.5 Crear `public/data/datos-sinteticos.json` con entidad `G00000001`, ejercicios 2024, 2025 y 2026 y los 3 perfiles: Elena Gómez (`00000001R`: 300/300/400 €), Carlos Ruiz (`00000002W`: 500/200/400 €) y Tecnología Solidaria S.L. (`B00000003`). _(T-01.2 a T-01.4, T-01.6)_": [
@@ -54,6 +109,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641036
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327772578
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327815609
       }
     ],
     "0.6 Implementar `storageService` (carga inicial desde JSON si `localStorage` está vacío o corrupto, guardar, restaurar) y botón «Restaurar datos demo» con confirmación en el footer. _(T-01.1, T-01.5)_": [
@@ -61,6 +126,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641154
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327821259
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327885647
       }
     ],
     "0.7 Pruebas de `storageService` con `localStorage` simulado y prueba que valida el JSON demo (perfiles, ejercicios, NIF sintéticos). _(T-01)_": [
@@ -68,6 +143,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641247
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797327890870
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328113590
       }
     ],
     "1.1 `validacionService`: NIF/NIE por módulo 23, CIF por formato y control, lista `NIF_SINTETICOS`, importe y fecha. Pruebas con válidos, inválidos y los 4 NIF sintéticos. _(R-F1-06)_": [
@@ -75,6 +160,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641407
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328118776
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328172961
       }
     ],
     "1.2 Componentes base: `CampoFormulario` (label, `aria-describedby`, `role=\"alert\"`, `aria-invalid`), `Modal` accesible (foco atrapado, `Esc`, retorno de foco), `TablaResponsive` (tarjetas bajo 640 px con `data-label`) y `NifEnmascarado`. _(T-02, T-04.4 a T-04.6)_": [
@@ -82,6 +177,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641500
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328184668
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328401122
       }
     ],
     "1.3 **Barra de accesibilidad**: `preferenciasService`, `vozService` y `BarraAccesibilidad` con toggle de alto contraste, texto 100/125/150 %, y lectura en voz alta (`es-ES`, con detener y mensaje si no hay soporte). Temas CSS `data-contraste` y `data-escala`. Persistencia de preferencias. _(T-02.1 a T-02.5, T-02.8)_": [
@@ -89,6 +194,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641600
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328407270
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328485264
       }
     ],
     "1.4 **Textos legales**: `legal/avisoLegal.ts`, `legal/politicaPrivacidad.ts` y `VERSION_POLITICA`, con aviso explícito de carácter orientativo, responsable, finalidad fiscal (Ley 49/2002 y Modelo 182) y derechos RGPD. Botones «Aviso Legal» y «Política de Privacidad» en el footer que abren el `Modal`. _(T-03)_": [
@@ -96,6 +211,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641717
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328491548
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328616162
       }
     ],
     "1.5 Vista `FichaEntidad`: formulario editable (denominación, NIF, domicilio, acogimiento Ley 49/2002), validación, guardado y confirmación `role=\"status\"`. _(R-F1-01)_": [
@@ -103,6 +228,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641834
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328621976
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328728602
       }
     ],
     "1.6 `consentimientoService` y vista `AltaDonante`: capa informativa básica, checkbox **desmarcado por defecto**, rechazo sin consentimiento, registro de timestamp ISO y versión de política, detección de NIF duplicado. Pruebas del servicio. _(R-F1-02)_": [
@@ -110,6 +245,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325641937
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328735220
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328844189
       }
     ],
     "1.7 Vista `Donantes`: listado responsive con NIF enmascarado y botón para revelarlo. _(R-F1-02.7, T-04.5)_": [
@@ -117,6 +262,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642042
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797328851170
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329029677
       }
     ],
     "1.8 `donacionService` (alta, derivación de ejercicio, agregados) y vista `Donaciones`: formulario (donante, fecha, importe, medio de pago), aviso informativo para efectivo, listado responsive. Pruebas de validación de importe y fecha. _(R-F1-03)_": [
@@ -124,6 +279,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642154
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329046384
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329416879
       }
     ],
     "1.9 `certificadoService`: constantes literales de las dos cláusulas (`legal/clausulas.ts`), `importeEnLetra`, código único estable `CERT-AAAA-NNNNNN`, `textoParaLectura`, bloqueo si no hay acogimiento o la donación está anonimizada. Pruebas: texto exacto de cláusulas, código estable, importes en letra (400 €, 1,50 €, 0,01 €). _(R-F1-04.1 a 4.6, 4.9, 4.10)_": [
@@ -131,6 +296,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642270
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329423455
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329561506
       }
     ],
     "1.10 Vista `CertificadoIndividual`: `<article>` con todos los datos del art. 24, botón «Imprimir» (`window.print()`), botón de lectura conectado a la barra, y `styles/impresion.css` básico (oculta menús, botones y barra). _(R-F1-04.7, 4.8)_": [
@@ -138,6 +313,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642409
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329567267
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329699303
       }
     ],
     "1.11 `portabilidadService` y `FichaDonante`: descarga JSON y eliminación con confirmación que anonimiza las donaciones. Prueba: no quedan datos personales tras eliminar. _(R-F1-05)_": [
@@ -145,6 +330,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642506
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329704236
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329808432
       }
     ],
     "1.12 **Punto de control Fase 1**: ejecutar todas las pruebas; recorrer a mano alta de donante, donación y certificado solo con teclado; comprobar 320 px y zoom 200 %; revisar impresión y lectura en voz alta; confirmar que ningún NIF aparece completo en listados.": [
@@ -152,6 +347,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642617
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329813603
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329930075
       }
     ],
     "2.1 Extender `certificadoService` con `generarCertificadoAnual(donanteId, ejercicio)`: líneas, total en cifras y letra, código estable por donante y ejercicio, rechazo sin donaciones. Pruebas con Elena 2026 (400 €) y Tecnología Solidaria 2025 (1.500 €). _(R-F2-01)_": [
@@ -159,6 +364,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642733
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329934765
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329977483
       }
     ],
     "2.2 Vista `CertificadoAnual` con selector de donante y ejercicio, mensaje si no hay donaciones, marca visible de periódicas, impresión y lectura en voz alta. _(R-F2-01)_": [
@@ -166,6 +381,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642857
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797329982263
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330142660
       }
     ],
     "2.3 Completar `styles/impresion.css`: `@page` A4 con 15 mm, texto negro sobre blanco, `break-inside: avoid`, cabecera de tabla repetida, sin URL impresas, independencia del modo alto contraste. Comprobar vista previa a PDF de ambos certificados. _(R-F2-02)_": [
@@ -173,6 +398,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325642982
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330148221
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330205279
       }
     ],
     "2.4 Añadir a `Donaciones` el checkbox «Donación periódica» y la periodicidad condicional; mostrar la marca en listados y certificados; permitir editar la marca sin cambiar códigos emitidos. _(R-F2-03)_": [
@@ -180,6 +415,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643114
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330211397
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330378808
       }
     ],
     "2.5 `donacionService.filtrar(...)` y vista `Historico`: filtros por donante, ejercicio, rango de fechas, medio de pago y periódicas; resumen `aria-live`; limpiar filtros; mensaje sin resultados; enlace al certificado individual. Pruebas de filtros combinados. _(R-F2-04)_": [
@@ -187,6 +432,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643214
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330383840
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330509793
       }
     ],
     "2.6 **Punto de control Fase 2**: pruebas completas; revisar el PDF exportado de ambos certificados; filtros con teclado y lector de pantalla; 320 px y 200 % de zoom.": [
@@ -194,6 +449,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643322
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330514786
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330625455
       }
     ],
     "3.1 `irpfService`: `importeAnual`, `esRecurrente` y `calcularDeduccion` en céntimos. Pruebas obligatorias: Elena 2026 = 267,50 € (recurrente); Carlos 2026 = 260,00 € (no recurrente); 250 € = 200,00 €; 100 € = 80,00 €; sin histórico; Elena 2025 sin ejercicio 2023 = 220,00 €; monotonía respecto al importe. _(R-F3-01.2 a 3.6, 3.10)_": [
@@ -201,6 +466,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643432
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330631933
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330689905
       }
     ],
     "3.2 Vista `SimuladorIrpf`: selección de donante y ejercicio o importe libre, cálculo en tiempo real, desglose con explicación de recurrencia, aviso «Simulación sin validez fiscal», `aria-live=\"polite\"`, mensaje para personas jurídicas. _(R-F3-01)_": [
@@ -208,6 +483,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643569
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330696129
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330785786
       }
     ],
     "3.3 `modelo182Service`: `construirRegistros` y `serializarCsv` (separador `;`, BOM UTF-8, coma decimal, `\\r\\n`, comillas escapadas, neutralización de fórmulas, exclusión de anonimizadas). Pruebas con 2026: Elena 400,00 recurrente, Carlos 400,00 no recurrente y Tecnología Solidaria S.L. con naturaleza `J` y razón social intacta, más prueba de inyección de fórmulas. _(R-F3-02)_": [
@@ -215,6 +500,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643719
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330792805
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330850799
       }
     ],
     "3.4 Vista `ExportadorModelo182`: selector de ejercicio, vista previa responsive con totales, descarga `modelo182-AAAA.csv` con `Blob`, aviso de que no es el fichero oficial de la AEAT. _(R-F3-02)_": [
@@ -222,6 +517,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643833
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330855834
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330988005
       }
     ],
     "3.5 **Punto de control Fase 3**: pruebas completas; verificar manualmente simulador y CSV con los tres perfiles; abrir el CSV en una hoja de cálculo y comprobar tildes y decimales.": [
@@ -229,6 +534,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325643944
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797330992900
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797331117134
       }
     ],
     "4.1 Auditoría final de accesibilidad: teclado, contraste normal y alto, zoom 200 %, 320/640/1280 px, lector de pantalla, Lighthouse/axe, `prefers-reduced-motion`. _(T-02, T-04)_": [
@@ -236,6 +551,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325644057
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797331122088
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797331352310
       }
     ],
     "4.2 Revisión de cumplimiento: ningún `console.log`, ningún código muerto, ningún secreto, todos los textos en español, NIF ficticios en todos los datos, NIF enmascarado en cada listado. _(T-04, steering 01 y 03)_": [
@@ -243,6 +568,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325644153
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797331357913
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797331547795
       }
     ],
     "4.3 Ejecutar el hook «Generar Checklist README para Entrega» para actualizar `README.md` con instrucciones, estructura de especificaciones, tabla WCAG/responsive y confirmación RGPD con datos sintéticos.": [
@@ -250,6 +585,16 @@
         "executionId": "44e639ca-9b49-44b5-b2c6-ebaa30922f97",
         "chatSessionId": "sess_fd71528b-1d34-4141-b221-9b7c814dd385",
         "timestamp": 1797325644279
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797331553684
+      },
+      {
+        "executionId": "4a5e0c01-aa7b-4eee-ba81-f1268094b53b",
+        "chatSessionId": "sess_1df86b53-652a-41c0-b73d-736f3fbcbeac",
+        "timestamp": 1797331614499
       }
     ]
   }

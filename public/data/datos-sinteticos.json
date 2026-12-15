@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "entidad": {
+    "denominacion": "Asociación Protectora Patitas en Casa",
+    "nif": "G00000001",
+    "domicilioFiscal": "Calle Ficticia 12, 28000 Madrid",
+    "acogidaLey49": true
+  },
+  "donantes": [
+    { "id": "d-001", "tipo": "fisica", "nombre": "Elena Gómez", "nif": "00000001R",
+      "domicilioFiscal": "Calle Ejemplo 1, 28001 Madrid",
+      "consentimiento": { "aceptado": true, "fechaHora": "2024-01-10T10:00:00.000Z", "versionPolitica": "1.0-prototipo" } },
+    { "id": "d-002", "tipo": "fisica", "nombre": "Carlos Ruiz", "nif": "00000002W",
+      "domicilioFiscal": "Avenida Demo 2, 08001 Barcelona",
+      "consentimiento": { "aceptado": true, "fechaHora": "2024-02-05T09:30:00.000Z", "versionPolitica": "1.0-prototipo" } },
+    { "id": "d-003", "tipo": "juridica", "nombre": "Tecnología Solidaria S.L.", "nif": "B00000003",
+      "domicilioFiscal": "Polígono Ficticio 3, 46001 Valencia", "email": "info@tecnologia-solidaria.example",
+      "consentimiento": { "aceptado": true, "fechaHora": "2024-03-01T12:00:00.000Z", "versionPolitica": "1.0-prototipo" } }
+  ],
+  "donaciones": [
+    { "id": "don-001", "donanteId": "d-001", "fecha": "2024-03-15", "importeCentimos": 30000, "medioPago": "transferencia", "periodica": false, "anonimizada": false },
+    { "id": "don-002", "donanteId": "d-001", "fecha": "2025-03-14", "importeCentimos": 30000, "medioPago": "transferencia", "periodica": false, "anonimizada": false },
+    { "id": "don-003", "donanteId": "d-001", "fecha": "2026-03-13", "importeCentimos": 40000, "medioPago": "tarjeta", "periodica": false, "anonimizada": false },
+    { "id": "don-004", "donanteId": "d-002", "fecha": "2024-05-20", "importeCentimos": 50000, "medioPago": "bizum", "periodica": false, "anonimizada": false },
+    { "id": "don-005", "donanteId": "d-002", "fecha": "2025-05-19", "importeCentimos": 20000, "medioPago": "tarjeta", "periodica": false, "anonimizada": false },
+    { "id": "don-006", "donanteId": "d-002", "fecha": "2026-05-18", "importeCentimos": 40000, "medioPago": "transferencia", "periodica": false, "anonimizada": false },
+    { "id": "don-007", "donanteId": "d-003", "fecha": "2024-06-10", "importeCentimos": 100000, "medioPago": "transferencia", "periodica": false, "anonimizada": false },
+    { "id": "don-008", "donanteId": "d-003", "fecha": "2025-06-09", "importeCentimos": 150000, "medioPago": "transferencia", "periodica": true, "periodicidad": "anual", "anonimizada": false },
+    { "id": "don-009", "donanteId": "d-003", "fecha": "2026-06-08", "importeCentimos": 200000, "medioPago": "transferencia", "periodica": true, "periodicidad": "anual", "anonimizada": false }
+  ],
+  "certificados": []
+}
