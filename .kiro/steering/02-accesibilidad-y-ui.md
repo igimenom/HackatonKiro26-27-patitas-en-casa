@@ -24,6 +24,24 @@ inclusion: always
 - Los mensajes de error de validación deben vincularse con `aria-describedby` y anunciarse con `role="alert"`.
 - Toda imagen, logotipo o icono informativo debe llevar atributo `alt` descriptivo; los iconos puramente decorativos llevarán `aria-hidden="true"`.
 
+## Paleta de Colores Oficial
+
+Usar exclusivamente estos colores de la identidad visual de Patitas en Casa:
+
+| Nombre          | HEX       | RGB              | Uso                              |
+|-----------------|-----------|------------------|----------------------------------|
+| Terracota Cálido | `#E06A55` | rgb(224, 106, 85) | Color principal (45%) — calidez, hogar y pasión |
+| Verde Teal      | `#216B61` | rgb(33, 107, 97)  | Color secundario (25%) — bienestar, confianza y naturaleza |
+| Dorado Cálido   | `#E8A43E` | rgb(232, 164, 62) | Acento (15%) — energía, amistad y alegría |
+| Arena Suave     | `#F7EAD6` | rgb(247, 234, 214) | Fondo y neutro (15%) — calma, cercanía y confort |
+| Pardo Oscuro    | `#3D2924` | rgb(61, 41, 36)   | Tipografía y contraste — legibilidad, tierra y estructura |
+
+**Reglas de aplicación:**
+- El **Pardo Oscuro** (`#3D2924`) es el color de texto principal sobre fondos claros; verificar ratio de contraste ≥ 4.5:1 contra Arena Suave.
+- El **Verde Teal** (`#216B61`) puede usarse como color de texto sobre Arena Suave (contraste suficiente).
+- Nunca usar Terracota ni Dorado Cálido como color de texto sobre fondo blanco sin verificar contraste.
+- En modo alto contraste, sustituir todos los colores por negro/blanco puro manteniendo la jerarquía visual.
+
 ## Diseño Responsive (Mobile-First desde 320px)
 - Prohibido el desplazamiento horizontal (`overflow-x: hidden` nunca como parche; usar layouts flexibles/grid).
 - En pantallas menores de 640px, las tablas de donantes y donaciones deben transformarse en **tarjetas apiladas** o contenedores responsivos con etiquetas visibles por campo.
